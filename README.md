@@ -56,4 +56,4 @@ Beginner C++ OOP Portfolio Project
 ![Delete Student](06-delete-student.png)
 
 ## Project Portfolio
-[View Portfolio PDF](Student_Management_System_Portfolio.pdf)
+[Open Portfolio PDF](./Student_Management_System_Portfolio.pdf)
