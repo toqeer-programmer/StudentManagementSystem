@@ -35,3 +35,22 @@ Muhammad Toqeer
 
 ## Project Type
 Beginner C++ OOP Portfolio Project
+## Project Screenshots
+
+### 01. Main Menu
+![Main Menu](01-main-menu.png)
+
+### 02. Add Student
+![Add Student](02-add-student.png)
+
+### 03. View Students
+![View Students](03-view-students.png)
+
+### 04. Search Student
+![Search Student](04-search-student.png)
+
+### 05. Update Student
+![Update Student](05-update-student.png)
+
+### 06. Delete Student
+![Delete Student](06-delete-student.png)
