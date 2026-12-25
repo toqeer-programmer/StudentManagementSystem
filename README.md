@@ -1,0 +1,37 @@
+# Student Management System
+
+## Project Overview
+A simple Student Management System developed using C++ and Object-Oriented Programming (OOP).
+
+## Features
+- Add New Student
+- View All Students
+- Search Student by Roll Number
+- Update Student Information
+- Delete Student Record
+- Automatic Grade Calculation
+- Save Student Records in a Text File
+
+## Technologies Used
+- C++
+- Object-Oriented Programming (OOP)
+- File Handling
+- Vectors
+
+## How to Run
+1. Install a C++ compiler (GCC).
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Compile the program:
+
+g++ -std=c++17 main.cpp -o main.exe
+
+5. Run the program:
+
+.\main.exe
+
+## Developer
+Muhammad Toqeer
+
+## Project Type
+Beginner C++ OOP Portfolio Project
