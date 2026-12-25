@@ -56,4 +56,4 @@ Beginner C++ OOP Portfolio Project
 ![Delete Student](06-delete-student.png)
 
 ## Project Portfolio
-[Download Portfolio PDF](./Student_Management_System_Portfolio.pdf)
+[Download Portfolio PDF](https://github.com/Toqeer-programmer/StudentManagementSystem/raw/refs/heads/main/Student_Management_System_Portfolio.pdf)
